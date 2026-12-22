@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repair-expert-mcp"
+version = "0.1.0"
+description = "Read-only Windows diagnostics exposed to a portable Claude Code agent over MCP"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.20,<2", "claude-agent-sdk==0.2.200"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

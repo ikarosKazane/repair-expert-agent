@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "repair": {
+      "command": "{{REPAIR_ROOT}}\\app\\mcp\\repair-mcp.exe",
+      "args": [],
+      "env": {
+        "REPAIR_ROOT": "{{REPAIR_ROOT}}",
+        "REPAIR_CASE_ID": "{{CASE_ID}}",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

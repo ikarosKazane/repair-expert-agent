@@ -1,0 +1,23 @@
+# Build output and runtime binary (never publish or commit)
+dist/
+build/
+*.spec
+runtime/
+*.exe
+
+# Per-machine state and case data
+state/
+reports/
+**/__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.env
+*.key
+secrets.*
+# Local pre-written secrets (never commit)
+.secrets/
+config/credentials.json
+
+# Local provider override (private gateway URL/model names; keep out of public repo)
+config/provider.json

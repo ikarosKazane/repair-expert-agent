@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Skill",
+      "mcp__repair__collect",
+      "mcp__repair__read_evidence",
+      "mcp__repair__list_fixes",
+      "mcp__repair__propose_fix",
+      "mcp__repair__get_fix_status",
+      "mcp__repair__save_report"
+    ],
+    "deny": [
+      "Bash",
+      "PowerShell",
+      "Read",
+      "Write",
+      "Edit",
+      "NotebookEdit",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "Task",
+      "Agent"
+    ]
+  }
+}
